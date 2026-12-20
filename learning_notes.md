@@ -1,4 +1,4 @@
-**What should the model Predict**
+**Day 15 What should the model Predict**
 ## Based on the input text or chat model should categorize which bucket the text falls into.
 ## Build Supervised learning model based on input(X or text) predicts one of 77 outpus(Y or Category)
 
@@ -20,3 +20,11 @@ testing rows:  3080
 
 ## NUmber of examples:
 13083
+
+**Day 16 Inspect the dataset and understand its labels**
+# highest => card_payment_fee_charged-187
+# lowest => contactless_not_working-35
+test split has equal distribution over training split which has varied distribution
+Training data has high distribution with lowest category being 35 highest being 187
+Model migh be attuned to spot higher category count query over lowest ones
+Test has equal distribution but it might not help the model in it's precision TP / TP + FP 
