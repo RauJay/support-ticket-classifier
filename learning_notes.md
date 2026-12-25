@@ -28,3 +28,10 @@ test split has equal distribution over training split which has varied distribut
 Training data has high distribution with lowest category being 35 highest being 187
 Model migh be attuned to spot higher category count query over lowest ones
 Test has equal distribution but it might not help the model in it's precision TP / TP + FP 
+
+**Day17 Validate text and label integrity**
+
+- Whitesapces:0
+- empty text:0
+- Two column names are not mixed up
+- Cleaning not required as longest (79 words) and shortest text are meaningful 
