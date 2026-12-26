@@ -4,3 +4,4 @@ datasets
 requests
 aiohttp
 matplotlib
+scikit-learn
