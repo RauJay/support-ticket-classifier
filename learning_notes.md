@@ -35,3 +35,12 @@ Test has equal distribution but it might not help the model in it's precision TP
 - empty text:0
 - Two column names are not mixed up
 - Cleaning not required as longest (79 words) and shortest text are meaningful 
+
+**Day18 Create a training/validation split**
+# stratification tries to maintain similar propotion of target in the validation split in regards to training split.
+
+ - Seed 42
+ - Patition size train/validation :: 8002/2001
+ - No overlaps found in split between validation and train sets
+ - Category proportions are nearly same which alludes to effective startification
+ - Asserting the test_data set iwth original banking test data confirms there is is modification.
