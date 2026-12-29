@@ -42,5 +42,14 @@ Test has equal distribution but it might not help the model in its precision TP 
  - Seed 42
  - Patition size train/validation :: 8002/2001
  - No overlaps found in split between validation and train sets
- - Category proportions are nearly same which indicates effective startification
- - Asserting the test_data set with original banking test data confirms there is no modification.
+ - Category proportions are nearly same which alludes to effective startification
+ - Asserting the test_data set iwth original banking test data confirms there is is modification.
+
+
+ **Day 19 Establish a majority-class baseline**
+ 
+ - Model has been construed to recoginze majority to establish
+ base line performance
+ - recall 1.0; precision 0.02;  accuracy 0.02    for card_payment_fee_charged intent only
+ - Based on Model orientation and prediction accuracy is reasonable as model predicts majority category 38 samples correctly out of 2001.   
+ 
