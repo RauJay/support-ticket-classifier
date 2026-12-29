@@ -27,7 +27,7 @@ testing rows:  3080
 test split has distribution similar to training split.
 Training data has high distribution with lowest category being 35 highest being 187
 Model might be attuned to spot higher category count query over lowest ones
-Test has equal distribution but it might not help the model in its precision TP / TP + FP 
+Test has similar distribution but it might not help the model in its precision TP / TP + FP 
 
 **Day17 Validate text and label integrity**
 
@@ -37,19 +37,19 @@ Test has equal distribution but it might not help the model in its precision TP 
 - Cleaning not required as longest (79 words) and shortest text are meaningful 
 
 **Day18 Create a training/validation split**
-# stratification tries to maintain similar proportion of target in the validation split in regards to training split.
+# stratification tries to maintain similar proportion of target in the validation split in relative to training split.
 
  - Seed 42
  - Patition size train/validation :: 8002/2001
- - No overlaps found in split between validation and train sets
- - Category proportions are nearly same which alludes to effective startification
- - Asserting the test_data set iwth original banking test data confirms there is is modification.
+ - No overlaps found between validation and train sets
+ - Category proportions are nearly indentical which alludes to effective startification
+ - Asserting the test_data set with original banking test data confirms there is no modification.
 
 
  **Day 19 Establish a majority-class baseline**
  
- - Model has been construed to recoginze majority to establish
- base line performance
+ - Model has been configured to recoginze majority to establish
+ baseline performance
  - recall 1.0; precision 0.02;  accuracy 0.02    for card_payment_fee_charged intent only
  - Based on Model orientation and prediction accuracy is reasonable as model predicts majority category 38 samples correctly out of 2001.   
  
