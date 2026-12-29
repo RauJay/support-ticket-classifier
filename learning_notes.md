@@ -27,7 +27,7 @@ testing rows:  3080
 test split has distribution similar to training split.
 Training data has high distribution with lowest category being 35 highest being 187
 Model might be attuned to spot higher category count query over lowest ones
-Test has similar distribution but it might not help the model in its precision TP / TP + FP 
+Test has similar propotion of intents as that of training split but it might not help the model in its precision TP / TP + FP 
 
 **Day17 Validate text and label integrity**
 
@@ -43,7 +43,7 @@ Test has similar distribution but it might not help the model in its precision T
  - Patition size train/validation :: 8002/2001
  - No overlaps found between validation and train sets
  - Category proportions are nearly indentical which alludes to effective startification
- - Asserting the test_data set with original banking test data confirms there is no modification.
+ - Asserting the test_data set with original banking test data confirms there is no modification which implies test_data from banking77 is not tampered with.
 
 
  **Day 19 Establish a majority-class baseline**
